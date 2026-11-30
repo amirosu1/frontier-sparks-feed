@@ -540,5 +540,15 @@ AI Generated</description>
     <pubDate>Sun, 29 Nov 2026 16:16:48 -0000</pubDate>
     <itunes:duration>984</itunes:duration>
   </item>
+  <item>
+    <title>Frontier Sparks — November 30, 2026</title>
+    <description>Alex and Jordan on a strange convergence: DeepMind credits recursive self-improvement for Gemini 4&apos;s speed while the UK&apos;s AI Security Institute warns capabilities could outpace oversight; Anthropic answers the Claude sabotage charge and admits a disclosed capability cap; frontier cyber AI goes to verified government defenders; agents set a Black Friday record on Stripe; Europe and Japan play the sovereign angle; OpenAI countersues Apple; and a vibe-coding shutdown carries a platform lesson.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1277093832163002/7d77df7f-8254-4549-8cb5-b3aa50df7efe/ep-df4d2b30-1611-451b-b043-55de5abac975.mp3" length="14746094" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-df4d2b30-1611-451b-b043-55de5abac975</guid>
+    <pubDate>Mon, 30 Nov 2026 16:35:28 -0000</pubDate>
+    <itunes:duration>921</itunes:duration>
+  </item>
 </channel>
 </rss>
