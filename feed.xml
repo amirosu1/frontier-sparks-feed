@@ -550,5 +550,15 @@ AI Generated</description>
     <pubDate>Mon, 30 Nov 2026 16:35:28 -0000</pubDate>
     <itunes:duration>921</itunes:duration>
   </item>
+  <item>
+    <title>Frontier Sparks — December 1, 2026</title>
+    <description>Alex and Jordan on Anthropic delaying its next model and proposing a frontier waiting-period law, OpenAI&apos;s same-day principles reply, Claude going on-premises at AWS re:Invent, Amazon&apos;s Quick office suite, the Dec 11 Custom GPT and Dec 17 Gemini Gems deadlines, Google&apos;s training-policy reversal, and grading agent work before scaling it.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1277093832163002/7d77df7f-8254-4549-8cb5-b3aa50df7efe/ep-71bd7d12-0eff-40ba-8283-3184a80a7622.mp3" length="15482956" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-71bd7d12-0eff-40ba-8283-3184a80a7622</guid>
+    <pubDate>Tue, 01 Dec 2026 16:25:00 -0000</pubDate>
+    <itunes:duration>968</itunes:duration>
+  </item>
 </channel>
 </rss>
