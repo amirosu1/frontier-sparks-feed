@@ -560,5 +560,15 @@ AI Generated</description>
     <pubDate>Tue, 01 Dec 2026 16:25:00 -0000</pubDate>
     <itunes:duration>968</itunes:duration>
   </item>
+  <item>
+    <title>Frontier Sparks — December 2, 2026</title>
+    <description>Alex and Jordan on Amazon open-sourcing Ergo, its 1.1-trillion-parameter model at one dollar per million input tokens, with guardrails, agent identity, and spend caps; OpenAI&apos;s funding round meeting valuation gravity while Anthropic trades higher; Tencent, Alibaba, and ByteDance shifting Nvidia budgets to domestic Chinese chips; Claude on the Apple Watch and Google&apos;s Gemini API price doubling; DeepMind&apos;s open CellGemma nominating a lab-validated cancer target; Ai2&apos;s tiny DR Tulu 2 research agent; Nvidia and SpaceX orbital compute; and Oxford naming slopaganda its Word of the Year.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1277093832163002/7d77df7f-8254-4549-8cb5-b3aa50df7efe/ep-5ce9c14b-0e0b-44c1-aff0-ba193bbf7fd6.mp3" length="18083498" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-5ce9c14b-0e0b-44c1-aff0-ba193bbf7fd6</guid>
+    <pubDate>Wed, 02 Dec 2026 16:20:18 -0000</pubDate>
+    <itunes:duration>1130</itunes:duration>
+  </item>
 </channel>
 </rss>
