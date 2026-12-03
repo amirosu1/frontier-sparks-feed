@@ -570,5 +570,15 @@ AI Generated</description>
     <pubDate>Wed, 02 Dec 2026 16:20:18 -0000</pubDate>
     <itunes:duration>1130</itunes:duration>
   </item>
+  <item>
+    <title>Frontier Sparks — December 3, 2026</title>
+    <description>Alex and Jordan on Gemini 4 Live cutting voice latency to 0.39 seconds and Live Translate to 1.83 seconds across 70+ languages; OpenAI&apos;s Dots always-on agent reaching ChatGPT Plus at $20 with its own virtual computer, password sign-in, and Wallet purchases; Salesforce Agent Identity and Agent Memory plus Ora&apos;s $75M bet on Agent Experience; Claude running on-premises via AWS AI Factories with Zero Operator Access; Jeff Dean&apos;s Discovery Loop raising a $1.2B seed; Berkeley FrontierCS 2, where Claude Opus 5.5 beat the authors on 28 of 48 real research tasks and 16 tasks beat everyone; NSA and CISA urging faster post-quantum migration while saying there is no immediate widespread threat; Europe&apos;s nudification ban taking effect and New Mexico&apos;s suit against xAI, aired as allegations; Cathie Wood on Nvidia share rotation; and ideas worth stealing from Ruben Hassid, Andrew Ng, and Anthropic.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1277093832163002/7d77df7f-8254-4549-8cb5-b3aa50df7efe/ep-084baeb6-4a2b-4e3b-a75c-91cd20551389.mp3" length="16875178" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-084baeb6-4a2b-4e3b-a75c-91cd20551389</guid>
+    <pubDate>Thu, 03 Dec 2026 16:03:00 -0000</pubDate>
+    <itunes:duration>1055</itunes:duration>
+  </item>
 </channel>
 </rss>
