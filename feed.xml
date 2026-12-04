@@ -580,5 +580,15 @@ AI Generated</description>
     <pubDate>Thu, 03 Dec 2026 16:03:00 -0000</pubDate>
     <itunes:duration>1055</itunes:duration>
   </item>
+  <item>
+    <title>Frontier Sparks — December 4, 2026</title>
+    <description>Alex and Jordan cover the AI Accord&apos;s new audit deadlines, OpenAI&apos;s reported revenue miss, the OpenAI-SpaceX Grok Build deal, Mistral&apos;s crash-simulation model, MedGemma 2, agent governance, and a short seller&apos;s case against SoftBank and Arm.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1277093832163002/7d77df7f-8254-4549-8cb5-b3aa50df7efe/ep-36e800ed-80db-48bc-8489-907365b95b1d.mp3" length="17655893" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-36e800ed-80db-48bc-8489-907365b95b1d</guid>
+    <pubDate>Fri, 04 Dec 2026 16:29:52 -0000</pubDate>
+    <itunes:duration>1103</itunes:duration>
+  </item>
 </channel>
 </rss>
