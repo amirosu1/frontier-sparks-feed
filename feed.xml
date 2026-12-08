@@ -610,5 +610,15 @@ AI Generated</description>
     <pubDate>Mon, 07 Dec 2026 17:40:30 GMT</pubDate>
     <itunes:duration>1052</itunes:duration>
   </item>
+  <item>
+    <title>Frontier Sparks — December 8, 2026</title>
+    <description>Alex and Jordan on QuickBooks in Claude going GA with ledger write access, the terminated Tesla-SpaceX merger talks, Meta Muse in the EU and CarPlay, the Interoperable Context pledge, Anthropic&apos;s randomized trial of Claude for scientists, schools blocking Google AI Overviews, the Anything shutdown, the DoorDash breach count, and three agent ideas worth stealing.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1277093832163002/7d77df7f-8254-4549-8cb5-b3aa50df7efe/ep-91b1a43f-5235-439c-a29b-36b731e58eea.mp3" length="15622522" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-91b1a43f-5235-439c-a29b-36b731e58eea</guid>
+    <pubDate>Tue, 08 Dec 2026 17:05:34 GMT</pubDate>
+    <itunes:duration>976</itunes:duration>
+  </item>
 </channel>
 </rss>
