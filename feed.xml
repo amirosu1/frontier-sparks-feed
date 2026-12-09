@@ -620,5 +620,15 @@ AI Generated</description>
     <pubDate>Tue, 08 Dec 2026 17:05:34 GMT</pubDate>
     <itunes:duration>976</itunes:duration>
   </item>
+  <item>
+    <title>Frontier Sparks — December 9, 2026</title>
+    <description>Alex and Jordan on Google&apos;s Gemini Agent and minis going global with rival models inside, OpenAI Dotmail giving ChatGPT Dots their own inboxes, Nano Banana 3, Meta Muse Ember 1.1, Anthropic&apos;s cryptography ban, the dwarf-planet candidate Claude helped find, Brad Smith&apos;s safety warning, Culper&apos;s AppLovin short, and governing agents at the wire.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1277093832163002/7d77df7f-8254-4549-8cb5-b3aa50df7efe/ep-93546a8d-659e-4e5a-925c-7496d25aaf07.mp3" length="15308635" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-93546a8d-659e-4e5a-925c-7496d25aaf07</guid>
+    <pubDate>Wed, 09 Dec 2026 17:08:22 GMT</pubDate>
+    <itunes:duration>957</itunes:duration>
+  </item>
 </channel>
 </rss>
