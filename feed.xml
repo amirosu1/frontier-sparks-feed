@@ -660,5 +660,15 @@ AI Generated</description>
     <pubDate>Sun, 13 Dec 2026 16:18:00 -0000</pubDate>
     <itunes:duration>1383</itunes:duration>
   </item>
+  <item>
+    <title>Frontier Sparks — December 14, 2026</title>
+    <description>Alex and Jordan cover OpenAI&apos;s GPT-6.3 Astra and its 24-hour Persistent Mode, the Wall Street Journal&apos;s report on OpenAI&apos;s revenue miss, the machine-checked math proof weekend, Dario Amodei on 60 Minutes, Gemini&apos;s 70 connected apps and home memory, Meta&apos;s WhatsApp enforcement against rival agents, and ideas worth stealing including the AI Hulud agent-config worm and Copilot decision models.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1277093832163002/7d77df7f-8254-4549-8cb5-b3aa50df7efe/ep-537c9206-5004-480a-89a2-f3dc8c23dda5.mp3" length="15711965" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-537c9206-5004-480a-89a2-f3dc8c23dda5</guid>
+    <pubDate>Mon, 14 Dec 2026 17:07:51 GMT</pubDate>
+    <itunes:duration>982</itunes:duration>
+  </item>
 </channel>
 </rss>
