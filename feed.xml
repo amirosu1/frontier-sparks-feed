@@ -670,5 +670,15 @@ AI Generated</description>
     <pubDate>Mon, 14 Dec 2026 17:07:51 GMT</pubDate>
     <itunes:duration>982</itunes:duration>
   </item>
+  <item>
+    <title>Frontier Sparks — December 15, 2026</title>
+    <description>Alex and Jordan on Google&apos;s free Gemini agent, OpenAI Skydive and the ChatGPT-Codex shared allowance, Anthropic&apos;s lockup day, Oracle and Cloudflare agent economics, Nvidia&apos;s reported China pause, DeepSeek open weights, and ideas worth stealing for agent builders.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1277093832163002/7d77df7f-8254-4549-8cb5-b3aa50df7efe/ep-af31b64a-0e81-4739-a19a-c33a30eeb858.mp3" length="20184964" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-af31b64a-0e81-4739-a19a-c33a30eeb858</guid>
+    <pubDate>Tue, 15 Dec 2026 19:12:19 +0000</pubDate>
+    <itunes:duration>1261</itunes:duration>
+  </item>
 </channel>
 </rss>
