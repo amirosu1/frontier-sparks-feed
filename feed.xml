@@ -680,5 +680,15 @@ AI Generated</description>
     <pubDate>Tue, 15 Dec 2026 19:12:19 +0000</pubDate>
     <itunes:duration>1261</itunes:duration>
   </item>
+  <item>
+    <title>Frontier Sparks — December 16, 2026</title>
+    <description>Alex and Jordan on Google and Nvidia decision models, Grok inside Copilot with a January 21 default deadline, Claude Duet switching on tomorrow, the Times-Google licensing deal, Jabil and Salesforce, the AppLovin short-versus-bull fight, and ideas worth stealing for agent builders.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1277093832163002/7d77df7f-8254-4549-8cb5-b3aa50df7efe/ep-9b120948-a26b-4096-8eb4-d447416aa221.mp3" length="16329709" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-9b120948-a26b-4096-8eb4-d447416aa221</guid>
+    <pubDate>Wed, 16 Dec 2026 16:20:00 +0000</pubDate>
+    <itunes:duration>1021</itunes:duration>
+  </item>
 </channel>
 </rss>
