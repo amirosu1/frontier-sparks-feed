@@ -690,5 +690,15 @@ AI Generated</description>
     <pubDate>Wed, 16 Dec 2026 16:20:00 +0000</pubDate>
     <itunes:duration>1021</itunes:duration>
   </item>
+  <item>
+    <title>Frontier Sparks — December 17, 2026</title>
+    <description>Alex and Jordan on the four-state AI safety lawsuit and its sworn declarations, Google&apos;s $1B FTC settlement and Gemini Live, Duplex, and Titanium, Meta Muse Video 2, Anthropic&apos;s $17B chip financing and eight-to-one agent fleet, the Komando phone privacy checklist, and ideas worth stealing on scoped agent permissions.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1277093832163002/7d77df7f-8254-4549-8cb5-b3aa50df7efe/ep-ef73d4af-2925-4fc8-986a-57a12c2e54c9.mp3" length="16910672" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-ef73d4af-2925-4fc8-986a-57a12c2e54c9</guid>
+    <pubDate>Thu, 17 Dec 2026 16:13:11 -0000</pubDate>
+    <itunes:duration>1057</itunes:duration>
+  </item>
 </channel>
 </rss>
