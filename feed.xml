@@ -720,5 +720,15 @@ AI Generated</description>
     <pubDate>Sun, 20 Dec 2026 15:20:31 GMT</pubDate>
     <itunes:duration>961</itunes:duration>
   </item>
+  <item>
+    <title>Frontier Sparks — December 21, 2026</title>
+    <description>Alex and Jordan cover OpenAI halting its EIM1 agent experiment, OpenAI Voyager and GPT-Ada, Anthropic blocking pretraining help in the next Opus and joining the Nasdaq-100 above two trillion dollars, Google Gemini Helium, the Lex Fridman Claude Code interview, fake Muse apps stealing Facebook sessions, and ideas worth stealing for agent builders.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1277093832163002/7d77df7f-8254-4549-8cb5-b3aa50df7efe/ep-98cc427c-17f4-4ec6-b9fb-bb6316883f9a.mp3" length="18726059" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-98cc427c-17f4-4ec6-b9fb-bb6316883f9a</guid>
+    <pubDate>Mon, 21 Dec 2026 16:24:37 GMT</pubDate>
+    <itunes:duration>1170</itunes:duration>
+  </item>
 </channel>
 </rss>
