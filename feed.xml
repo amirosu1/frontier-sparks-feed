@@ -730,5 +730,15 @@ AI Generated</description>
     <pubDate>Mon, 21 Dec 2026 16:24:37 GMT</pubDate>
     <itunes:duration>1170</itunes:duration>
   </item>
+  <item>
+    <title>Frontier Sparks — December 22, 2026</title>
+    <description>Alex and Jordan cover the Claude Opus 5.6 and Sonnet 5.6 launch, Meta&apos;s Muse Network agent coordination and the India WhatsApp scrutiny, the labs-versus-White-House regulation split, Culper&apos;s unverified Nvidia financing claim, the AI and post-quantum crypto warning, and a Komando home-inventory tip, closing with purpose-bound agent budgets and other ideas worth stealing.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1277093832163002/7d77df7f-8254-4549-8cb5-b3aa50df7efe/ep-710d6f9f-a294-4b20-9248-495cda27b29c.mp3" length="16596557" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-710d6f9f-a294-4b20-9248-495cda27b29c</guid>
+    <pubDate>Tue, 22 Dec 2026 15:14:32 GMT</pubDate>
+    <itunes:duration>1037</itunes:duration>
+  </item>
 </channel>
 </rss>
