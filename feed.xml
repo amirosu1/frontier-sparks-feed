@@ -760,5 +760,15 @@ AI Generated</description>
     <pubDate>Thu, 24 Dec 2026 15:11:46 GMT</pubDate>
     <itunes:duration>1017</itunes:duration>
   </item>
+  <item>
+    <title>Frontier Sparks — December 25, 2026</title>
+    <description>Alex and Jordan on OpenAI&apos;s revised EIM-1 investigation, Trump signing the AI chip bill, Claude&apos;s saved logins and who holds the key, Things opening to three chatbots, 400 robots learning to wash dishes, and why agents that ask beat agents that guess.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1277093832163002/7d77df7f-8254-4549-8cb5-b3aa50df7efe/ep-bb9962c2-72f4-4d22-8f7e-fda9688062f7.mp3" length="20153390" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-bb9962c2-72f4-4d22-8f7e-fda9688062f7</guid>
+    <pubDate>Fri, 25 Dec 2026 15:50:00 GMT</pubDate>
+    <itunes:duration>1259</itunes:duration>
+  </item>
 </channel>
 </rss>
