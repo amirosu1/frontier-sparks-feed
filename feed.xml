@@ -790,5 +790,15 @@ AI Generated</description>
     <pubDate>Mon, 28 Dec 2026 16:30:00 GMT</pubDate>
     <itunes:duration>1041</itunes:duration>
   </item>
+  <item>
+    <title>Frontier Sparks — December 29, 2026</title>
+    <description>Alex and Jordan on the UK regulator&apos;s warning never to share banking passwords with an AI agent, sworn researcher declarations in the state lawsuit against the labs, Codex Cloud&apos;s live iPhone previews, Amazon renting OpenAI&apos;s agent loop, Kimi&apos;s price cut, and ideas worth stealing.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1277093832163002/7d77df7f-8254-4549-8cb5-b3aa50df7efe/ep-76ca9e57-023a-4bbf-829a-2bfdf9b29d24.mp3" length="19392514" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-76ca9e57-023a-4bbf-829a-2bfdf9b29d24</guid>
+    <pubDate>Tue, 29 Dec 2026 16:11:17 GMT</pubDate>
+    <itunes:duration>1212</itunes:duration>
+  </item>
 </channel>
 </rss>
