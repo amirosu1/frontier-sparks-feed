@@ -810,5 +810,15 @@ AI Generated</description>
     <pubDate>Wed, 30 Dec 2026 16:23:36 GMT</pubDate>
     <itunes:duration>1153</itunes:duration>
   </item>
+  <item>
+    <title>Frontier Sparks — December 31, 2026</title>
+    <description>Alex and Jordan close out 2026: SpaceX reportedly training Grok on Claude outputs, Anthropic&apos;s retention-policy fight, Qwen Image 3.5 and MiniCPM-o 5.5 open releases, Gemini&apos;s free AI phone calls, and ideas worth stealing.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1277093832163002/7d77df7f-8254-4549-8cb5-b3aa50df7efe/ep-ecdff287-bc93-412a-94e8-b6c484904ec5.mp3" length="17019342" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-ecdff287-bc93-412a-94e8-b6c484904ec5</guid>
+    <pubDate>Thu, 31 Dec 2026 16:00:00 +0000</pubDate>
+    <itunes:duration>1064</itunes:duration>
+  </item>
 </channel>
 </rss>
